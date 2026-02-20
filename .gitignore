@@ -1,13 +1,5 @@
 # Compiled binaries and packages
-*.exe
-*.o
-*.obj
-*.dll
-*.so
-*.dylib
-*.a
-*.lib
-*.bin
+
 go.sum
 vendor/
 
