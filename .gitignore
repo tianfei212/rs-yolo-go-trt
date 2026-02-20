@@ -1,0 +1,49 @@
+# Compiled binaries and packages
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.bin
+go.sum
+vendor/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.bak
+*.orig
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+
+# Build artifacts
+build/
+dist/
+output/
+
+# TensorRT Engine files
+models/*.engine
+
+# Wails build artifacts (if using Wails)
+# The provided spec document seems to be for GLMRS-Portrait-Collector which uses Wails.
+# Assuming rs-yolo-go-trt might also involve UI or similar build steps.
+frontend/dist/
+build/
+wails.json
+wails-build-*.json
+
+# Configuration files that might contain sensitive info or be environment-specific
+# Consider if specific configs should be tracked or excluded based on your project needs.
+configs/*.yaml
+!configs/collector_config.yaml.example # Example for keeping example configs
+
+# OS generated files
+.DS_Store
+Thumbs.db
