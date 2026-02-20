@@ -1,19 +1,15 @@
 package types
 
-// BBox 定义了标准的边界框结构
-type BBox struct {
-	XMin float32
-	YMin float32
-	XMax float32
-	YMax float32
-}
+import (
+	"image"
+)
 
 // ObjectInfo 定义了单个检测目标的通用信息
 type ObjectInfo struct {
-	ClassID    int     // 类别 ID
-	ClassName  string  // 类别名称
-	Confidence float32 // 置信度得分
-	BBox       BBox    // 目标边界框
+	ClassID    int             // 类别 ID
+	ClassName  string          // 类别名称
+	Confidence float32         // 置信度得分
+	BBox       image.Rectangle // 使用标准库的矩形表示目标边界框
 }
 
 // MaskInfo 定义了实例分割任务中独有的掩码信息
